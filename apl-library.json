@@ -1,0 +1,20 @@
+{
+  "name": "tortoise",
+  "package": "tortoise-orm",
+  "version": "1.0.0",
+  "title": "مكتبة tortoise — ORM غير متزامن للغة APL",
+  "description": "ORM غير متزامن. كلمات عربية للغة APL تلف حزمة tortoise.",
+  "entry": "tortoise_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tortoise-orm"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tortoise"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tortoise"
+}
